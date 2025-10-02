@@ -1,0 +1,21 @@
+/* Custom styles for a polished look */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hide the default file input */
+#htmlFile {
+    display: none;
+}
+
+/* Custom spinner animation */
+.spinner {
+    border-top-color: #3498db;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
